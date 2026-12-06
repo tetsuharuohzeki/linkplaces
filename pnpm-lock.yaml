@@ -259,8 +259,8 @@ catalogs:
       specifier: ^1.4.0
       version: 1.4.0
     globals:
-      specifier: ^17.14.0
-      version: 17.14.0
+      specifier: ^17.15.0
+      version: 17.15.0
     option-t:
       specifier: ^56.1.2
       version: 56.1.2
@@ -335,7 +335,7 @@ importers:
         version: 10.15.0(supports-color@7.2.0)
       globals:
         specifier: 'catalog:'
-        version: 17.14.0
+        version: 17.15.0
       prettier:
         specifier: 'catalog:'
         version: 3.10.1
@@ -2353,8 +2353,8 @@ packages:
     resolution: {integrity: sha512-oahGvuMGQlPw/ivIYBjVSrWAfWLBeku5tpPE2fOPLi+WHffIWbuh2tCjhyQhTBPMf5E9jDEH4FOmTYgYwbKwtQ==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globby@16.2.4:
@@ -5338,7 +5338,7 @@ snapshots:
 
   globals@14.0.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globby@16.2.4:
     dependencies:
