@@ -29,7 +29,7 @@ catalog:
   expect-type: ^1.4.0
   globals: ^17.14.0
   option-t: ^56.1.2
-  postcss: ^8.5.33
+  postcss: ^8.5.34
   postcss-import: ^17.0.1
   prettier: ^3.10.1
   react: 19.3.1
