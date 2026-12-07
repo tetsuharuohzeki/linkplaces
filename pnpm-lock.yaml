@@ -238,8 +238,8 @@ catalogs:
       specifier: ^8.74.0
       version: 8.74.0
     ava:
-      specifier: ^8.5.0
-      version: 8.5.0
+      specifier: ^8.6.0
+      version: 8.6.0
     eslint:
       specifier: ^10.15.0
       version: 10.15.0
@@ -329,7 +329,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       ava:
         specifier: 'catalog:'
-        version: 8.5.0(@ava/typescript@7.0.0)(rollup@4.68.8)(supports-color@7.2.0)
+        version: 8.6.0(@ava/typescript@7.0.0)(rollup@4.68.8)(supports-color@7.2.0)
       eslint:
         specifier: 'catalog:'
         version: 10.15.0(supports-color@7.2.0)
@@ -1729,8 +1729,8 @@ packages:
   atomically@2.1.1:
     resolution: {integrity: sha512-P4w9o2dqARji6P7MHprklbfiArZAWvo07yW7qs3pdljb3BWr12FIB7W+p0zJiuiVsUpRO0iZn1kFFcpPegg0tQ==}
 
-  ava@8.5.0:
-    resolution: {integrity: sha512-b3QZLx0R6vziwOZFhXySwu8rt/6UKmhCkjV1m7GlibzG2I1jXbHTZdbtvXUHbIDyPphMuC6AuHGZ6l5++QNklg==}
+  ava@8.6.0:
+    resolution: {integrity: sha512-+dL6qq7ptAtq2Oci0DwgBwMFzyTvEJgl+aLhEFIGUAE5PXU3iTCib5LQ2JBBb3iESCTnxdCbYZfoFICWG++mDA==}
     engines: {node: ^22.20 || ^24.12 || >=26}
     hasBin: true
     peerDependencies:
@@ -4638,7 +4638,7 @@ snapshots:
       stubborn-fs: 2.0.0
       when-exit: 2.1.5
 
-  ava@8.5.0(@ava/typescript@7.0.0)(rollup@4.68.8)(supports-color@7.2.0):
+  ava@8.6.0(@ava/typescript@7.0.0)(rollup@4.68.8)(supports-color@7.2.0):
     dependencies:
       '@vercel/nft': 1.11.15(rollup@4.68.8)(supports-color@7.2.0)
       acorn: 8.19.0
