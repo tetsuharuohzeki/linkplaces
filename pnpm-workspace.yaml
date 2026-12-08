@@ -38,7 +38,7 @@ catalog:
   tinyspy: ^4.0.6
   turbo: ^2.11.13
   typescript: ^7.1.1-rc
-  web-ext: ^10.8.0
+  web-ext: ^10.9.0
 
 catalogs:
   # Workaround some packages' `peerDependencies` which specify `typescript` to `*` but they only work with `^6`.
