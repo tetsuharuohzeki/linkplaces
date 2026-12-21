@@ -68,6 +68,31 @@
                 "//#eslint"
             ]
         },
+        "build": {
+            "dependsOn": [
+                // @prettier-ignore
+                "^build",
+                "build:js",
+                "build:css",
+                "clean"
+            ]
+        },
+        "build:js": {
+            "cache": false,
+            "dependsOn": [
+                // @prettier-ignore
+                "^build",
+                "clean"
+            ]
+        },
+        "build:css": {
+            "cache": false,
+            "dependsOn": [
+                // @prettier-ignore
+                "^build",
+                "clean"
+            ]
+        },
         "@linkplaces/app#clean:dist": {
             "cache": false
         },
