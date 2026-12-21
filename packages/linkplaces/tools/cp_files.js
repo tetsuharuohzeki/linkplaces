@@ -79,6 +79,9 @@ async function copyFile(source, dest, { isDebug: _isDebug, isVerbose: _isVerbose
     if (!baseDir) {
         throw new Error('no baseDir');
     }
+    if (!baseDir.endsWith('/')) {
+        throw new Error('baseDir must ends with `/`');
+    }
 
     const source = argv.source;
     if (!source) {
