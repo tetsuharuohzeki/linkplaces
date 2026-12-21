@@ -13,11 +13,11 @@ async function createSourceToDestinationMapList(baseDir, sourceList, destination
         const actualSourcePath = path.resolve(baseDir, normalizedSource);
 
         const sourceStat = await fs.stat(actualSourcePath);
-        if (sourceStat.isDirectory()) {
+        if (!sourceStat.isFile()) {
             return null;
         }
 
-        const relativePath = normalizedSource.replace(baseDir, '');
+        const relativePath = path.relative(baseDir, actualSourcePath);
         const dest = path.join(normalizedDest, relativePath);
 
         const entry = {
