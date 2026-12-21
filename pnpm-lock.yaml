@@ -315,9 +315,6 @@ importers:
       '@monorepo-utils/workspaces-to-typescript-project-references':
         specifier: 'catalog:'
         version: 3.0.2
-      '@reflink/reflink':
-        specifier: 'catalog:'
-        version: 0.1.20
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.12
@@ -527,6 +524,9 @@ importers:
 
   packages/tools:
     dependencies:
+      '@reflink/reflink':
+        specifier: 'catalog:'
+        version: 0.1.20
       option-t:
         specifier: 'catalog:'
         version: 56.1.2

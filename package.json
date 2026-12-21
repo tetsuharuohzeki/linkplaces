@@ -9,7 +9,6 @@
         "@linkplaces/eslint_config": "workspace:*",
         "@linkplaces/tools": "workspace:*",
         "@monorepo-utils/workspaces-to-typescript-project-references": "catalog:",
-        "@reflink/reflink": "catalog:",
         "@types/node": "catalog:",
         "@types/react": "catalog:",
         "@types/react-dom": "catalog:",
