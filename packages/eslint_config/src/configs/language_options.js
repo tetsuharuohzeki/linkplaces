@@ -13,6 +13,7 @@ export const languageOptionsForModule = Object.freeze({
     ecmaVersion,
     sourceType: 'module',
     globals: {
+        ...globals.builtin,
         ...globals.nodeBuiltin,
     },
 });
@@ -24,6 +25,7 @@ export const languageOptionsForCommonJS = Object.freeze({
     ecmaVersion,
     sourceType: 'commonjs',
     globals: {
+        ...globals.builtin,
         ...globals.node,
         ...globals.commonjs,
     },
@@ -36,6 +38,7 @@ export const languageOptionsForTesting = Object.freeze({
     ecmaVersion,
     sourceType: 'module',
     globals: {
+        ...globals.builtin,
         ...globals.nodeBuiltin,
         ...globals.browser,
     },
