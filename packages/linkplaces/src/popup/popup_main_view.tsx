@@ -65,8 +65,8 @@ function Header({ onClick }: HeaderProps): ReactNode {
                     <PanelListItem onClick={onClick}>
                         <PanelListItemIcon>
                             <PopupItemIcon
-                                icondir={ICON_DIR}
-                                iconfile={'sidebars.svg'}
+                                data-icondir={ICON_DIR}
+                                data-iconfile={'sidebars.svg'}
                             />
                         </PanelListItemIcon>
                         <PanelListItemText>{'View LinkPlaces Sidebar'}</PanelListItemText>
@@ -125,8 +125,8 @@ function FolderListItem(props: FolderListItemProps): ReactNode {
                 <PanelListItem onClick={onClick}>
                     <PanelListItemIcon>
                         <PopupItemIcon
-                            icondir={ICON_DIR}
-                            iconfile={'folder.svg'}
+                            data-icondir={ICON_DIR}
+                            data-iconfile={'folder.svg'}
                         />
                     </PanelListItemIcon>
                     <PanelListItemText>{item.title}</PanelListItemText>
@@ -174,8 +174,8 @@ function ItemListItem(props: ItemListItemProps): ReactNode {
                 <PanelListItem>
                     <PanelListItemIcon>
                         <PopupItemIcon
-                            icondir={ICON_DIR}
-                            iconfile={'default_favicon.svg'}
+                            data-icondir={ICON_DIR}
+                            data-iconfile={'default_favicon.svg'}
                         />
                     </PanelListItemIcon>
                     <PanelListItemText>{label}</PanelListItemText>

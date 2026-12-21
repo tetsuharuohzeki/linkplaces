@@ -11,8 +11,8 @@ import { NullableOperator } from 'option-t/nullable';
 import type { Undefinable } from 'option-t/undefinable';
 import type { HTMLAttributes as ReactHTMLAttributes } from 'react';
 
-export const ATTR_NAME_ICON_DIR = 'icondir';
-export const ATTR_NAME_ICON_FILE = 'iconfile';
+export const ATTR_NAME_ICON_DIR = 'data-icondir';
+export const ATTR_NAME_ICON_FILE = 'data-iconfile';
 
 function pathGeneratorGen(colorScheme: string): (baseDir: string, filename: string) => string {
     return (baseDir, filename) => {
