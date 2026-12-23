@@ -21,7 +21,7 @@ import { transform } from '@swc/core';
  *  @param  {FilterOption}  filterOptions
  *  @returns    {Plugin}
  */
-export function swc(swcOptions, filterOptions) {
+export function reactTransform(swcOptions, filterOptions) {
     assert.ok(!!swcOptions);
     assert.ok(!!filterOptions);
 

@@ -15,7 +15,7 @@ import {
     ENABLE_REACT_PROFILER,
     ENABLE_REACT_COMPILER,
 } from './tools/buildconfig.js';
-import { swc } from './tools/rollup_swc_bridge.js';
+import { reactTransform } from './tools/rollup_react_transform.js';
 import { swcOptions } from './tools/swc_config.js';
 
 console.log(`
@@ -144,7 +144,7 @@ export default async function createConfiguration(_commandLineArgs) {
                 },
             }),
 
-            swc(swcOptions, {
+            reactTransform(swcOptions, {
                 include: ['**/**/*.jsx'],
             }),
         ],
