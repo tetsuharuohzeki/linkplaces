@@ -16,7 +16,6 @@ import {
     ENABLE_REACT_COMPILER,
 } from './tools/buildconfig.js';
 import { reactTransform } from './tools/rollup_react_transform.js';
-import { swcOptions } from './tools/swc_config.js';
 
 console.log(`
 =========== rollup configuration vars ============
@@ -144,7 +143,7 @@ export default async function createConfiguration(_commandLineArgs) {
                 },
             }),
 
-            reactTransform(swcOptions, {
+            reactTransform({
                 include: ['**/**/*.jsx'],
             }),
         ],

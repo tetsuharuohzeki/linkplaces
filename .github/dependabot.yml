@@ -40,9 +40,6 @@ updates:
               patterns:
                   - eslint
                   - "@eslint/*"
-          swc:
-              patterns:
-                  - "@swc/*"
           turborepo:
               patterns:
                   - turbo

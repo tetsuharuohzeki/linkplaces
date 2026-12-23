@@ -3,7 +3,7 @@
 import { ENABLE_REACT_COMPILER } from './buildconfig.js';
 
 /**
- * @import { ReactCompilerOptions } from '@swc/core';
+ * @import { ReactCompilerOptions } from "oxc-transform-react";
  */
 
 /**

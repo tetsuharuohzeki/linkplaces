@@ -44,12 +44,12 @@
     },
     "devDependencies": {
         "@linkplaces/tools": "workspace:*",
-        "@rollup/pluginutils": "catalog:",
         "@rollup/plugin-alias": "catalog:",
         "@rollup/plugin-commonjs": "catalog:",
         "@rollup/plugin-node-resolve": "catalog:",
         "@rollup/plugin-replace": "catalog:",
-        "@swc/core": "catalog:",
+        "@rollup/pluginutils": "catalog:",
+        "oxc-transform-react": "catalog:",
         "postcss": "catalog:",
         "postcss-import": "catalog:",
         "rollup": "catalog:"

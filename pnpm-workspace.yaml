@@ -14,7 +14,6 @@ catalog:
   '@rollup/plugin-commonjs': ^29.1.2
   '@rollup/plugin-node-resolve': ^16.1.0
   '@rollup/plugin-replace': ^6.1.0
-  '@swc/core': ^1.16.31
   '@types/node': ^26.6.12
   '@types/react': ^19.3.4
   '@types/react-dom': ^19.3.0
@@ -39,6 +38,7 @@ catalog:
   turbo: ^2.11.17
   typescript: ^7.1.2
   web-ext: ^10.10.0
+  oxc-transform-react: ^0.163.0
 
 catalogs:
   # Workaround some packages' `peerDependencies` which specify `typescript` to `*` but they only work with `^6`.
@@ -59,7 +59,7 @@ blockExoticSubdeps: true
 
 strictDepBuilds: true
 allowBuilds:
-  '@swc/core': false
+  oxc-transform-react: false
   spawn-sync: false
   unrs-resolver: false
 

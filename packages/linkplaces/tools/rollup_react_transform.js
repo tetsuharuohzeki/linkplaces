@@ -2,11 +2,14 @@
 import * as assert from 'node:assert/strict';
 
 import { createFilter } from '@rollup/pluginutils';
-import { transform } from '@swc/core';
+import { transform } from 'oxc-transform-react';
+
+import { IS_DEVELOPMENT_MODE } from './buildconfig.js';
+import { getReactCompilerConfig } from './react_compiler_config.js';
 
 /**
  *  @import { FilterPattern } from '@rollup/pluginutils';
- *  @import { Options as SWCOptions } from '@swc/core';
+ *  @import { TransformOptions, TransformResult } from 'oxc-transform-react';
  *  @import { Plugin } from 'rollup';
  */
 
@@ -17,28 +20,37 @@ import { transform } from '@swc/core';
  */
 
 /**
- *  @param {SWCOptions} swcOptions
  *  @param  {FilterOption}  filterOptions
  *  @returns    {Plugin}
  */
-export function reactTransform(swcOptions, filterOptions) {
-    assert.ok(!!swcOptions);
+export function reactTransform(filterOptions) {
     assert.ok(!!filterOptions);
 
     const filter = createFilter(filterOptions.include, filterOptions.exclude);
 
+    const reactCompiler = getReactCompilerConfig();
+
+    /** @type   {TransformOptions} */
+    const opt = {
+        jsx: {
+            runtime: 'automatic',
+            development: IS_DEVELOPMENT_MODE,
+        },
+        sourcemap: true,
+        reactCompiler,
+    };
+
     return {
-        name: 'swc',
+        name: 'react-transform',
         async transform(code, id) {
             if (!filter(id)) {
                 return null;
             }
 
-            const transformed = await transform(code, {
-                ...swcOptions,
-                sourceMaps: true,
-                filename: id,
-            });
+            /**
+             *  @type   {TransformResult}
+             */
+            const transformed = await transform(id, code, opt);
             return transformed;
         },
     };
