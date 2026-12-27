@@ -38,7 +38,7 @@ catalog:
   turbo: ^2.11.17
   typescript: ^7.1.2
   web-ext: ^10.10.0
-  oxc-transform-react: ^0.163.0
+  oxc-transform-react: ^0.164.0
 
 catalogs:
   # Workaround some packages' `peerDependencies` which specify `typescript` to `*` but they only work with `^6`.
